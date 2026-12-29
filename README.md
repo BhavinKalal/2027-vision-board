@@ -2,22 +2,33 @@
 
 An interactive personal vision board for 2027, built as a responsive, standalone website.
 
+## Experience
+
+The opening hero now uses the included `assets/cover.png` artwork. The board brings six areas of intention into one editable space: career growth, financial freedom, entrepreneurship, health and discipline, personal brand, and life experiences.
+
 ## Features
-- Six editable vision areas: career, financial freedom, entrepreneurship, health, personal brand, and life experiences.
-- Rearrangeable vision cards on desktop using drag and drop.
-- Milestone checkboxes and a live progress indicator.
-- Add custom vision cards, edit titles/descriptions/mantras, save changes locally, and reset the board.
-- Responsive layout for mobile and desktop.
-- No backend or build step required.
+
+- Cinematic cover image integrated into the live page and social preview metadata.
+- Six editable vision areas with personal mantras, next actions and optional target dates.
+- Rearrange cards with desktop drag-and-drop or on-card up/down controls (including touch devices).
+- Mark milestones and see the live completion indicator.
+- Add or delete custom visions.
+- Save changes in browser local storage.
+- Export a JSON backup and import a previously exported board.
+- Responsive desktop and mobile layouts, keyboard-accessible controls, and reduced-motion support.
+- No backend, framework, or build step required.
 
 ## Run locally
-Open `index.html` in a modern browser. The site uses browser local storage to save edits on that device and browser.
+
+Keep `index.html` and the `assets/` folder together, then open `index.html` in a modern browser. The cover image is loaded from the relative path `assets/cover.png`.
 
 ## Publish with GitHub Pages
-1. Create a public GitHub repository (for example, `2027-vision-board`).
-2. Upload `index.html`, `README.md`, and the `assets/` folder to the repository root.
-3. In repository Settings → Pages, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
-4. Wait for the Pages deployment and use the URL shown in Settings → Pages as the project link.
 
-## Submission copy
-See `SUBMISSION.md` for the project title and description.
+1. Keep `index.html` at the repository root.
+2. Keep the cover image at `assets/cover.png`.
+3. In repository Settings → Pages, publish from branch `main` and folder `/(root)`.
+4. Wait for the Pages deployment, then open the public Pages URL.
+
+## Privacy note
+
+Vision edits and milestone status are stored in local storage in the current browser only. They are not uploaded to a server. Use **Export my board** to create a portable JSON backup. Social preview image metadata points to `assets/cover.png`.
